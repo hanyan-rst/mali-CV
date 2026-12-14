@@ -57,7 +57,7 @@ resume:
     - name: Cloud File Dropbox (file.imoe.ac.cn)
       description: Designed and deployed a Serverless File Transfer Assistant utilizing a Direct-to-S3 upload architecture to eliminate server bottlenecks, featuring secure OIDC integration and local authentication for access control, while providing a dedicated management interface for administrative S3 bucket operations and claim-code-based file retrieval.
       contribution:
-    - name: A Robust Multi-Classification Algorithm Based on TabNet for Infrared Spectral Data of Chinese herbal medicine
+    - name: A Robust Multi-Classification Algorithm Based on TabNet for Infrared Spectral Data of Chinese herbal medicine (SCI)
       description: Infrared Physics and Technology
       contribution: Data visualization, Resources and Data curation during the research.
     - name: Application and Deployment of VPN Technology in Enterprise Networks
